@@ -51,7 +51,7 @@ export default function Footer() {
             <li><Link href="#" className="hover:text-white transition">Features</Link></li>
             <li><Link href="#" className="hover:text-white transition">Properties</Link></li>
             <li><Link href="#" className="hover:text-white transition">Testimonials</Link></li>
-            <li><Link href="#" className="hover:text-white transition">FAQ's</Link></li>
+            <li><Link href="#" className="hover:text-white transition">FAQ&apos;s</Link></li>
           </ul>
         </div>
 

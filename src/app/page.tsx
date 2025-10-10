@@ -84,7 +84,7 @@ export default function Page() {
       title: "Seaside Serenity Villa",
       description:
         "A stunning 4-bedroom, 3-bathroom villa in a peaceful suburban neighborhood...",
-      price: "550,000",
+      price: "300,900,000",
       features: [
         { icon: "/Icony/Icon (2).png", label: "4-Bedroom" },
         { icon: "/Icony/Icon (1).png", label: "3-Bathroom" },
@@ -96,7 +96,7 @@ export default function Page() {
       title: "Metropolitan Haven",
       description:
         "A chic and fully-furnished 2-bedroom apartment with panoramic city views...",
-      price: "550,000",
+      price: "500,000,000",
       features: [
         { icon: "/Icony/Icon (2).png", label: "2-Bedroom" },
         { icon: "/Icony/Icon (1).png", label: "2-Bathroom" },
@@ -108,7 +108,7 @@ export default function Page() {
       title: "Rustic Retreat Cottage",
       description:
         "An elegant 3-bedroom, 2.5-bathroom townhouse in a gated community...",
-      price: "550,000",
+      price: "700,000,000",
       features: [
          { icon: "/Icony/Icon (2).png", label: "3-Bedroom" },
         { icon: "/Icony/Icon (1).png", label: "3-Bathroom" },

@@ -14,3 +14,18 @@
 .glow-circle {
   box-shadow: 0 0 20px 4px rgba(168, 85, 247, 0.6);
 }
+
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 6s linear infinite;
+}
+
